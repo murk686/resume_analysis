@@ -1,4 +1,5 @@
- 
+📄 AI Resume Analyzer
+An intelligent, locally-run resume analysis tool powered by Ollama and LLMs (like Llama3, Mistral, Gemma) that evaluates your resume against a job description and provides actionable feedback. 
 ![Streamlit App](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-black?logo=ollama&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
